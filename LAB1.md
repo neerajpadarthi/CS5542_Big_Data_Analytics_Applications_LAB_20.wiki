@@ -67,7 +67,7 @@
 * It is mainly used for Image feature extractions.
 * Modified the code to take the traffic-related images to perform the Swift Extraction.
 * Below are the Referred image screenshot, code screenshots, and the respective output screenshots.
-
+* We can see that Road and Sign has the major contribution of images 
 
 # Image Used
 
