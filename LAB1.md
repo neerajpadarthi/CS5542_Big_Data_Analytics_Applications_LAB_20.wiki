@@ -10,7 +10,7 @@
 * Report the Image Statistics based on each word after the processing
 * Sample images based on words in the project theme and perform SIFT Feature Extraction.
 
-# Download the Data Set
+# Downloaded the Data Set
 
 * Downloaded the SBU DataSet.
 * Merging the two Input files into Pandas Data Frame columns(Captions Name, Image Links)
