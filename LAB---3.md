@@ -41,7 +41,10 @@
 * Once the data is fetched, iterated the records and downloaded the images for the keys.
 * Used counter for image names.
 * Once the keywords are fetched, I have a created a new CSV which contains the respective counter ID and the caption. 
-* Over here I have taken 720 images, splitted into train(600) and test(120)set. THe test and train set contains only the image names which is the ID column from the caption's csv. Also, Kmeans clustering also requires the captions, so iterated over the ID and captions togenerate the train, test and caption text files. 
+* Over here I have taken 720 images, split into train(600) and test(120)set. THe test and train set contains only the image names which is the ID column from the caption's csv. Also, Kmeans clustering also requires the captions, so iterated over the ID and captions togenerate the train, test and caption text files. 
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab2/Documentation/SBTcaptions.png)
+) 
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab1/documentation/Import%20Statements.png)
 
@@ -51,9 +54,6 @@
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab2/Documentation/downloading_images.png)
 
-![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab2/Documentation/SBTcaptions.png)
-) 
-
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/generateFiles.png)
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/description.png)
@@ -61,3 +61,45 @@
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/train.png)
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/test.png)
+
+## Model
+
+* It mainly consists of 3 steps which are:-
+1. Preprocessing Model.
+2. Defining the Model.
+3. Fitting the Model.
+
+* Preprocessing Data
+1. Firstly, we will load the descritption.txt, train images, and features.pkl so that we can use it in fitting the model.
+2. Now we will train the model on the training data set's images and the caption through which we would be deciding the best model to fit.
+3. Basically, the generation of the words is based on the previous word that has generated. We will be using the strings startseq and endseq. These tokens between the start and end sequence are added to the loaded descriptions.
+4. To_lines and tokenizer are used in converting the dictionary of descriptions into a list of strings.
+5. Overall the training process is followed as splitting the description into words. The model is trained on one word and the photo and it generates the next word. Now, the first two words of the description will be provided to the model as input with the image to generate the next word. This is how the model will be trained. Generation of the words stops with the end sequence.
+6.The model will now output a prediction as a probability distribution over other words in the dictionary. output data is encoded using one-hot
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/loadData.png)
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/loadSet.png)
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/sequence.png)
+
+
+* Defining the Model
+
+1. Basically, it requires the feature extractor model and sequence processor model 
+2. Feature extractor model requires input photo features of a vector of 4096 elements. 
+2. Sequence processor model needs input sequences with a predefined length which is fed to embedding layer and next by an LSTM layer with 256 memory units.
+3. Above 2 models produce 256 element vector and we have avoided the overfitting by giving 50% dropout layer. 
+4. Finally the decode model combines both using an addition operation and fed to a dense 256 neuron layer that can predict the entore output vocabulary for the next word.
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/defineModel.png)
+
+* Fitting the model
+
+1. Now we would save the best trained model by checking the accuracy of the trained model on the holdout development dataset.
+2. Once the best model is selected we will fit the model for 20 epochs.
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/TrainTestFit.png)
+
+
+
