@@ -41,7 +41,7 @@
 * Once the data is fetched, iterated the records and downloaded the images for the keys.
 * Used counter for image names.
 * Once the keywords are fetched, I have a created a new CSV which contains the respective counter ID and the caption. 
-* Over here I have taken 720 images, split into the train(600) and test(120)set. THe test and train set contains only the image names which are the ID column from the caption's csv. Also, Kmeans clustering also requires the captions, so iterated over the ID and captions togenerate the train, test, and caption text files. 
+* Over here I have taken 720 images, split into the train(600) and test(120)set. THe test and train set contains only the image names which are the ID column from the caption's CSV. Also, K-means clustering also requires the captions, so iterated over the ID and captions to generate the train, test, and caption text files. 
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab2/Documentation/SBTcaptions.png)
 ) 
@@ -127,7 +127,7 @@
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/EvalRouge.png)
 
-# Generate new captions
+## Generate new captions
 
 * We are passing the description text and tokenizer of the description file.
 * We are giving a new image to generate the caption.
@@ -136,15 +136,15 @@
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/generateCaptionOutput.png)
 
-# Data Analytics based on Unsupervised Learning
+## Data Analytics based on Unsupervised Learning
 
 * K-Means Clustering 
 
-1.K-Means Clustering is used to classify the text.
-2.We have choosen the number of clusters as 5.
-3.The code will form 5 clusters on the caption data.
-4.Now we would give a new caption to the model.
-5.It would predict to which cluster it belongs.
+1. K-Means Clustering is used to classify the text.
+2. We have chosen the number of clusters as 5.
+3. The code will form 5 clusters on the caption data.
+4. Now we would give a new caption to the model.
+5. It would predict to which cluster it belongs.
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab3/Documentation/Kmeans.png)
 
