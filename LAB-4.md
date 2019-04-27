@@ -35,6 +35,24 @@
       
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/segmwntation.png)
 
+# Image1 
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/711.jpg)
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/711.png)
+
+# Image2
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/715.jpg) 
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/715.png)
+
+# Image3
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/cars.jpg)
+
+![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_LAB_20/blob/master/Lab4/Documentation/cars.png)
+
+
 # Creating Show and tell Model(Lab3 Continuation) 
 
 ## Extract Features 
